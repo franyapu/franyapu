@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hola, soy Franco 👋
 
 🎓 Estudiante de Ingeniería en Sistemas en UTN  
