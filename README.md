@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**franyapu/franyapu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hola, soy Franco 👋
 
-Here are some ideas to get you started:
+🎓 Estudiante de Ingeniería en Sistemas en UTN  
+💻 Interesado en desarrollo web, automatización e IA  
+🎬 Editor de video y creador de contenido
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías
+- HTML
+- CSS
+- JavaScript
+- C++
+- SQL
+- Node.js
+
+## Actualmente
+- Aprendiendo frontend y backend
+- Armando proyectos personales
+- Buscando primeras experiencias IT
